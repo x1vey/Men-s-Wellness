@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "logo": "THE EMBODIED MAN",
+    "links": ["THE VISION", "THE ACADEMY", "BROTHERHOOD", "EVENTS", "MANIFESTO"]
+  },
+  "hero": {
+    "line1": "BE",
+    "line2": "MORE",
+    "line3": "THAN",
+    "line4": "A MAN.",
+    "tagline": "Men were made for more. Reclaim your purpose, power, and legacy.",
+    "cta": "JOIN THE MOVEMENT",
+    "ctaSecondary": "LEARN MORE",
+    "image": "https://images.pexels.com/photos/1703314/pexels-photo-1703314.jpeg?auto=compress&cs=tinysrgb&w=1920"
+  },
+  "ticker": {
+    "items": ["INITIATION", "BROTHERHOOD", "LEADERSHIP", "PURPOSE", "POWER", "INTEGRITY", "EMBODIED MAN", "RECLAIM YOUR LIFE"]
+  },
+  "academy": {
+    "eyebrow": "THE ACADEMY",
+    "title": "THE 12-MONTH JOURNEY",
+    "description": "An immersive, structured path into Embodied Masculine Leadership. Not a workshop. Not a seminar. A full initiation into the man you were always meant to become.",
+    "cta": "EXPLORE",
+    "ctaSecondary": "LEARN MORE",
+    "image": "https://images.pexels.com/photos/1365425/pexels-photo-1365425.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    "imageSecondary": "https://images.pexels.com/photos/2088203/pexels-photo-2088203.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "badgeText": "12 MONTHS"
+  },
+  "mission": {
+    "eyebrow": "OUR MISSION",
+    "body": "We've been accused of having a one-track mind. And to those accusations we say - thank you. Because we know it's by focusing on one thing that many things happen. And at The Embodied Man Institute, that one thing was always masculine wholeness. We have gone deeper into this work than anyone, getting our hands dirty and our hearts open at every step.",
+    "cta": "LEARN MORE",
+    "closing": "transformation is always possible.\nJust step inside and join the forge.",
+    "coordinates": "45.5017° N — 73.5673° W",
+    "image": "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "imageSecondary": "https://images.pexels.com/photos/1703314/pexels-photo-1703314.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  "bigText": {
+    "line1": "NEVER",
+    "line2": "SETTLE",
+    "line3": "DOWN",
+    "steps": [
+      "Select your journey",
+      "Commit to the process",
+      "Reclaim your power"
+    ],
+    "descriptor": "Subscribe to our elite brotherhood and save up to 15% on immersive events. Choose the path that suits your calling.",
+    "cta": "SUBSCRIBE",
+    "image": "https://images.pexels.com/photos/838827/pexels-photo-838827.jpeg?auto=compress&cs=tinysrgb&w=600"
+  },
+  "brotherhood": {
+    "eyebrow": "THE BROTHERHOOD",
+    "title": "YOU WERE NEVER\nMEANT TO\nDO THIS ALONE.",
+    "description": "Immersive experiences designed to forge deep bonds, test your edges, and embody what you've learned. These events are the forge. You are the steel.",
+    "cta": "VIEW EVENTS",
+    "ctaSecondary": "LEARN MORE",
+    "image": "https://images.pexels.com/photos/1181391/pexels-photo-1181391.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    "imageSecondary": "https://images.pexels.com/photos/1660424/pexels-photo-1660424.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "badgeText": "EVENTS"
+  },
+  "programs": [
+    {
+      "title": "THE ACADEMY",
+      "duration": "12 MONTHS",
+      "type": "LEADERSHIP",
+      "focus": "EMBODIED MASTERY",
+      "level": "TRANSFORMATIONAL",
+      "image": "https://images.pexels.com/photos/1547248/pexels-photo-1547248.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "title": "INITIATION RETREAT",
+      "duration": "7 DAYS",
+      "type": "IMMERSIVE",
+      "focus": "INITIATION",
+      "level": "FOUNDATIONAL",
+      "image": "https://images.pexels.com/photos/2422915/pexels-photo-2422915.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "title": "FACILITATOR TRAINING",
+      "duration": "6 MONTHS",
+      "type": "CERTIFICATION",
+      "focus": "LEADERSHIP & SERVICE",
+      "level": "ADVANCED",
+      "image": "https://images.pexels.com/photos/2962226/pexels-photo-2962226.jpeg?auto=compress&cs=tinysrgb&w=800"
+    }
+  ],
+  "footer": {
+    "logo": "THE EMBODIED MAN INSTITUTE",
+    "tagline": "MEN WERE MADE FOR MORE.",
+    "links": ["THE VISION", "THE ACADEMY", "BROTHERHOOD", "EVENTS", "MANIFESTO", "CONTACT"],
+    "copyright": "© 2026 THE EMBODIED MAN INSTITUTE. ALL RIGHTS RESERVED."
+  }
+}
